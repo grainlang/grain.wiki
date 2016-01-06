@@ -16,7 +16,7 @@ When called with `blockElse`, returned type is inferred (when possible), e.g. in
 
 `value` is of type numeric.
 
-When one or more functions return more than one thing, when selects as many values to return as possible, e.g.
+When one or more functions return more than one thing, `when` selects as many values to return as possible, e.g.
 
     value1 is return0, value2 is return1 = when(
             condition0 = { false }, block0 = { true, 1, "string" },
@@ -24,7 +24,7 @@ When one or more functions return more than one thing, when selects as many valu
             blockElse = { [0, 1], false, "else" }
     )
 
-You could skip returned value. See [Multiple return values] for more details.
+You could skip returned value. See [[Multiple return values|Multiple-return-values]] for more details.
 
 When in doubt, i.e. returned value(s) cannot be inferred, you need to specify which is used.
 
