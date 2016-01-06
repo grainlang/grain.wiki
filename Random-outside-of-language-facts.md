@@ -6,3 +6,6 @@
 * distributed standard library, new additions can be voted on (majority wins)
 * final executable doesn't contain the whole standard library, only required code
 * real time push / pull
+* visual IDE, speech code input
+* genetic algorithms trying to figure out implementation based on tests - for simple, algorithmic functions
+* mind controlled IDE, thought code input - much faster than anything else (before AI)
